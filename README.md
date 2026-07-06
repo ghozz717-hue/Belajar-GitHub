@@ -1,1 +1,1 @@
-git commit -m "commit pertama"
+git status
